@@ -1,1 +1,8 @@
-<!doctype html><meta http-equiv="refresh" content="0; url=Köz___Qəhvə___QR_Menyu.html">
+<!doctype html><meta charset="utf-8"><script>
+fetch("https://api.github.com/repos/turanquliyev040-ctrl/koz-qehw/contents/")
+  .then(r=>r.json())
+  .then(files=>{
+    const f = files.find(x=>x.name.endsWith(".html") && x.name!=="index.html");
+    if(f) location.replace(encodeURIComponent(f.name));
+  });
+</script>
